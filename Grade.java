@@ -2,7 +2,7 @@ public class Grade {
     public static void main(String[] args){
 
 
-    int grade =90;
+    int grade =77;
 
     if (grade >= 90) {
         System.out.println("A");
