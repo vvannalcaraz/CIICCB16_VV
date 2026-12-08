@@ -1,13 +1,8 @@
 public class Grade {
     public static void main(String[] args){
 
-
-<<<<<<< HEAD
-    int grade = 77;
-=======
     int grade =77;
->>>>>>> refs/remotes/origin/main
-
+    
     if (grade >= 90) {
         System.out.println("A");
          }
